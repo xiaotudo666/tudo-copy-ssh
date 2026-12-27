@@ -4,7 +4,7 @@ tudo-copy-ssh 是一款用 Swift 和 SwiftUI 开发的 macOS SSH 客户端。它
 
 A native macOS SSH client that pairs each command with its output. Press **⌘⇧C** to copy the latest exchange, then paste it into a bug report, your notes or an AI chat.
 
-**[下载 v1.0.0 · Download DMG](https://github.com/xiaotudo666/tudo-copy-ssh/releases/download/v1.0.0/tudo-copy-ssh-macos.dmg)** · [发布说明 · Release notes](https://github.com/xiaotudo666/tudo-copy-ssh/releases/tag/v1.0.0) · [English guide](#english)
+**[下载 v1.0.0 · Download DMG](https://github.com/xiaotudo666/tudo-copy-ssh/releases/download/v1.0.0/tudo-copy-ssh-macos.dmg)** · [发布说明 · Release notes](https://github.com/xiaotudo666/tudo-copy-ssh/releases/tag/v1.0.0) · [English guide](#english) · [X · @xiaotudo666](https://x.com/xiaotudo666)
 
 Apple Silicon (arm64) · macOS 14+ · Swift · SwiftUI
 
