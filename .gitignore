@@ -1,0 +1,16 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+build/
+dist/
+DerivedData/
+.env
+.env.*
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+secrets/
+servers.json
+conversation.json
+passwords.json
